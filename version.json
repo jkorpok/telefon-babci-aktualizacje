@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/Jkorpok/telefon-babci-aktualizacje/main/apk/Telefon-Babci.apk",
-  "notes": "Przyciski głośności zapalają i gaszą ekran"
+  "notes": "Chowanie pasków, komunikat przy dzwonieniu, sprawdzanie karty SIM"
 }

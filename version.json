@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/Jkorpok/telefon-babci-aktualizacje/main/apk/Telefon-Babci.apk",
-  "notes": "Aktualizacja tylko na żądanie z panelu"
+  "notes": "Tryb kiosku, SMS-y w panelu, zdalne WiFi/GPS/Bluetooth, namierzanie"
 }

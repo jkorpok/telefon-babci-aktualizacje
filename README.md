@@ -1,6 +1,6 @@
 # Telefon Babci – aktualizacje
 
-Najnowsza wersja: **1.7**
+Najnowsza wersja: **1.8**
 
 Pobierz: [Telefon-Babci.apk](https://github.com/Jkorpok/telefon-babci-aktualizacje/raw/main/apk/Telefon-Babci.apk)
 

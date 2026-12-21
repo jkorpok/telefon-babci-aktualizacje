@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/Jkorpok/telefon-babci-aktualizacje/main/apk/Telefon-Babci.apk",
-  "notes": "Lepsze namierzanie, poprawka komunikatu WiFi"
+  "notes": "Połączenia przez internet z panelu do babci"
 }

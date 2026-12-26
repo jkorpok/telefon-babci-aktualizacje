@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "apkUrl": "https://raw.githubusercontent.com/Jkorpok/telefon-babci-aktualizacje/main/apk/Telefon-Babci.apk",
-  "notes": "Zdalne kody operatora, wyłączanie poczty głosowej"
+  "notes": "Historia baterii i stan ładowarki"
 }
